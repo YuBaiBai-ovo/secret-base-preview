@@ -6,9 +6,10 @@
     <meta name="theme-color" content="#101323">
     <meta name="robots" content="noindex,nofollow">
     <link rel="icon" href="data:,">
+    <link rel="preload" as="image" href="./assets/story/bedroom-asleep.webp" fetchpriority="high">
     <title>为你准备的秘密基地</title>
-    <script type="module" crossorigin src="./assets/index-BcwK_geo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dw4d6vjl.css">
+    <script type="module" crossorigin src="./assets/index-ObPEgNLH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DKwCQCOo.css">
   </head>
   <body>
     <main class="garden-app">
@@ -60,16 +61,7 @@
             <div class="stage-frame">
               <div id="scene-viewport" class="scene-viewport" role="group" aria-label="夜间花园" tabindex="-1">
                 <div id="scene-stage" class="scene-stage">
-                  <div class="scenery" aria-hidden="true">
-                    <div class="scenery-stars"></div>
-                    <div class="scenery-moon"></div>
-                    <div class="scenery-hills"></div>
-                    <div class="scenery-lake"></div>
-                    <div class="scenery-path"></div>
-                    <div class="scenery-house"><i></i><b></b></div>
-                    <div class="scenery-lights"></div>
-                  </div>
-                  <img id="scene-image" class="scene-image" alt="" decoding="async">
+                  <img id="scene-image" class="scene-image" alt="" decoding="async" fetchpriority="high">
                   <div id="attic-constellation" class="attic-constellation" aria-hidden="true"></div>
                   <div class="garden-trim" aria-hidden="true">
                     <span class="garden-trim-moon">☾<i>✦</i></span>
@@ -181,7 +173,7 @@
       </header>
       <div class="story-body">
         <div class="story-scene">
-          <img id="story-image" class="story-image" alt="" decoding="async" hidden>
+          <img id="story-image" class="story-image" alt="" decoding="async" fetchpriority="high" hidden>
           <span class="story-window-sky" aria-hidden="true"><i></i></span>
           <button id="story-envelope" class="story-envelope" type="button" hidden>
             <span class="story-envelope-art" aria-hidden="true"><i>✦</i></span>
