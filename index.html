@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101323">
+    <meta name="robots" content="noindex,nofollow">
+    <link rel="icon" href="data:,">
+    <title>为你准备的秘密基地</title>
+    <script type="module" crossorigin src="./assets/index-BcwK_geo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dw4d6vjl.css">
+  </head>
+  <body>
+    <main class="garden-app">
+      <section id="intro" class="intro" aria-labelledby="invite-title">
+        <div class="invite">
+          <div class="invite-art" aria-hidden="true">
+            <div class="scenery">
+              <div class="scenery-stars"></div>
+              <div class="scenery-moon"></div>
+              <div class="scenery-hills"></div>
+              <div class="scenery-lake"></div>
+              <div class="scenery-path"></div>
+              <div class="scenery-house"><i></i><b></b></div>
+              <div class="scenery-lights"></div>
+            </div>
+            <img id="intro-scene" class="invite-image" alt="" decoding="async">
+          </div>
+          <div class="invite-copy">
+            <span class="invite-emblem" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h1 id="invite-title">为你准备的<span>秘密基地</span></h1>
+            <p>沿着亮灯的小径，去看看藏在这里的礼物。</p>
+            <div class="invite-actions">
+              <button id="enter-garden" class="button button--gold" type="button" hidden>走进花园</button>
+              <button id="replay-prologue" class="button button--quiet" type="button" hidden>重看月夜来信</button>
+              <a class="text-link" href="./reading.html">直接看礼物</a>
+              <button id="intro-sound-toggle" class="button button--quiet sound-control" type="button" aria-label="背景音乐" aria-pressed="true" data-sound-toggle hidden>
+                <span class="sound-icon" aria-hidden="true"><i></i></span>
+                <span data-sound-label>音乐开</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="garden" class="garden" aria-labelledby="garden-heading" hidden>
+        <div class="garden-shell">
+          <header class="garden-header">
+            <div class="garden-identity">
+              <button id="garden-return-intro" class="button button--quiet" type="button" aria-label="返回邀请页">邀请页</button>
+              <h1 id="garden-heading" tabindex="-1">秘密基地</h1>
+            </div>
+            <button id="sound-toggle" class="button button--quiet sound-control" type="button" aria-label="背景音乐" aria-pressed="true" data-sound-toggle hidden>
+              <span class="sound-icon" aria-hidden="true"><i></i></span>
+              <span data-sound-label>音乐开</span>
+            </button>
+          </header>
+
+          <div class="garden-play">
+            <div class="stage-frame">
+              <div id="scene-viewport" class="scene-viewport" role="group" aria-label="夜间花园" tabindex="-1">
+                <div id="scene-stage" class="scene-stage">
+                  <div class="scenery" aria-hidden="true">
+                    <div class="scenery-stars"></div>
+                    <div class="scenery-moon"></div>
+                    <div class="scenery-hills"></div>
+                    <div class="scenery-lake"></div>
+                    <div class="scenery-path"></div>
+                    <div class="scenery-house"><i></i><b></b></div>
+                    <div class="scenery-lights"></div>
+                  </div>
+                  <img id="scene-image" class="scene-image" alt="" decoding="async">
+                  <div id="attic-constellation" class="attic-constellation" aria-hidden="true"></div>
+                  <div class="garden-trim" aria-hidden="true">
+                    <span class="garden-trim-moon">☾<i>✦</i></span>
+                    <span class="garden-trim-leaves"><i></i><i></i><i></i></span>
+                    <span class="garden-trim-stars"><i>✦</i><i>✧</i><i>✦</i></span>
+                  </div>
+                  <div id="guide" class="character character--guide">
+                    <span class="character-shadow" aria-hidden="true"></span>
+                    <div class="character-figure">
+                      <img id="guide-sprite" class="character-image" alt="短发引路角色" decoding="async">
+                      <span class="character-placeholder" data-character-fallback aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    </div>
+                  </div>
+                  <div id="recipient" class="character character--recipient">
+                    <span class="character-shadow" aria-hidden="true"></span>
+                    <div class="character-figure">
+                      <img id="recipient-sprite" class="character-image" alt="双辫收礼角色" decoding="async">
+                      <span class="character-placeholder" data-character-fallback aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    </div>
+                  </div>
+                  <span id="ghost-stars" class="ghost-stars" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span id="walk-marker" class="walk-marker" aria-hidden="true" hidden></span>
+                  <button id="gift-hotspot" class="gift-hotspot" type="button" aria-label="查看礼物">
+                    <span class="present-icon" aria-hidden="true"><i></i></span>
+                  </button>
+                  <button id="scene-door" class="gift-hotspot door-hotspot" type="button" aria-label="进小屋" hidden>
+                    <span class="door-icon" aria-hidden="true"></span>
+                  </button>
+                  <button id="attic-door" class="gift-hotspot door-hotspot attic-door" type="button" aria-label="上星光阁" hidden>
+                    <span aria-hidden="true">✦</span>
+                  </button>
+                  <button id="house-note" class="gift-hotspot house-note" type="button" aria-label="读前厅的便笺" hidden>
+                    <span class="envelope-icon" aria-hidden="true"></span>
+                  </button>
+                  <button id="swing-spot" class="scene-retreat button" type="button" hidden>秋千</button>
+                  <button id="fireplace-spot" class="scene-retreat button" type="button" hidden>烤火</button>
+                  <button id="star-window-spot" class="scene-retreat button" type="button" hidden>看夜空</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="garden-panel">
+              <div class="garden-controls">
+                <button id="tour-button" class="button button--gold" type="button">带我去下一份</button>
+                <button id="skip-motion" class="button button--gold" type="button" hidden>跳过移动</button>
+                <button id="scene-transfer" class="button button--quiet" type="button" hidden>进小屋</button>
+                <button id="attic-transfer" class="button button--quiet" type="button" hidden>上星光阁</button>
+                <button id="replay-attic-art" class="button button--quiet" type="button" hidden>回看星窗插画</button>
+                <button id="view-toggle" class="button button--quiet view-toggle" type="button" aria-controls="scene-viewport" aria-pressed="false" hidden>看全景</button>
+                <button id="replay-final-letter" class="button button--quiet" type="button" hidden>再读最后一封信</button>
+                <a id="download-finale" class="text-link" download hidden>保存星光阁图片</a>
+                <a class="text-link" href="./reading.html">直接看礼物</a>
+              </div>
+              <p id="scene-pan-hint" class="scene-pan-hint" hidden></p>
+            </div>
+          </div>
+          <p id="garden-status" class="sr-only" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="gift-dialog" class="gift-dialog" aria-labelledby="gift-title">
+      <article class="gift-card">
+        <header class="gift-header">
+          <h2 id="gift-title">礼物预览</h2>
+          <button id="gift-close" class="gift-close" type="button" aria-label="关闭礼物" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="gift-content">
+          <figure class="gift-media">
+            <span id="gift-photo-placeholder" class="gift-photo-placeholder">
+              <span class="present-icon" aria-hidden="true"><i></i></span>
+              <span>礼物照片待补</span>
+            </span>
+            <img id="gift-photo" class="gift-photo" alt="" decoding="async" hidden>
+            <figcaption id="gift-photo-caption" hidden></figcaption>
+          </figure>
+          <div class="gift-words">
+            <div id="gift-text" class="gift-text" aria-live="polite"></div>
+            <details id="making-note" class="making-note" hidden>
+              <summary>制作小记</summary>
+              <div id="making-note-text"></div>
+            </details>
+            <div id="gift-pagination" class="gift-pagination" hidden>
+              <button id="gift-prev" class="button button--paper" type="button">上一段</button>
+              <span id="gift-progress" class="gift-progress" aria-live="polite"></span>
+              <button id="gift-next" class="button button--paper" type="button">下一段</button>
+            </div>
+            <button id="gift-full" class="plain-button" type="button" aria-pressed="false" hidden>查看全文</button>
+          </div>
+        </div>
+        <details id="gift-gallery" class="gift-gallery" hidden>
+          <summary>更多图片</summary>
+          <div id="gift-gallery-items"></div>
+        </details>
+        <footer class="gift-footer">
+          <button id="replay-gift-story" class="button button--paper" type="button" hidden>重看对白</button>
+          <button id="gift-return" class="button button--ink" type="button">返回花园</button>
+        </footer>
+      </article>
+    </dialog>
+
+    <dialog id="story-dialog" class="story-dialog" aria-labelledby="story-title" data-mode="stage">
+      <header class="story-header">
+        <h2 id="story-title" tabindex="-1">月夜来信</h2>
+        <button id="story-sound-toggle" class="button button--quiet sound-control" type="button" aria-label="背景音乐" aria-pressed="true" data-sound-toggle hidden>
+          <span class="sound-icon" aria-hidden="true"><i></i></span>
+          <span data-sound-label>音乐开</span>
+        </button>
+      </header>
+      <div class="story-body">
+        <div class="story-scene">
+          <img id="story-image" class="story-image" alt="" decoding="async" hidden>
+          <span class="story-window-sky" aria-hidden="true"><i></i></span>
+          <button id="story-envelope" class="story-envelope" type="button" hidden>
+            <span class="story-envelope-art" aria-hidden="true"><i>✦</i></span>
+            <span id="story-envelope-label">拆开信封</span>
+          </button>
+        </div>
+        <section class="story-card">
+          <p id="story-speaker" class="story-speaker" hidden></p>
+          <div id="story-text" class="story-text" aria-live="polite" aria-atomic="true"></div>
+          <footer class="story-actions">
+            <button id="story-skip" class="button story-skip" type="button">跳过</button>
+            <button id="story-prev" class="button story-prev" type="button" hidden>上一张</button>
+            <button id="story-return-garden" class="button story-return-garden" type="button" hidden>返回秘密基地</button>
+            <button id="story-continue" class="button button--gold story-continue" type="button">继续</button>
+          </footer>
+        </section>
+      </div>
+      <div class="story-curtains" aria-hidden="true"><i></i><i></i></div>
+    </dialog>
+
+    <audio id="scene-music" preload="none" loop hidden></audio>
+  </body>
+</html>
